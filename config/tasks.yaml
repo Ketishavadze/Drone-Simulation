@@ -1,0 +1,13 @@
+task1:
+  name: "SHAVADZE"
+  num_drones: 100
+  initial_config: "grid"
+  
+task2:
+  text: "HAPPY NEW YEAR!"
+  num_drones: 100
+  
+task3:
+  video_path: "data/video/tracking_video.mp4"
+  num_drones: 100
+  tracking_mode: "optical_flow"

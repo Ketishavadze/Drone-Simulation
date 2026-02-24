@@ -1,0 +1,17 @@
+physical:
+  mass: 1.0
+  kp: 3.0
+  kd: 3.0
+  krep: 80.0
+  vmax: 3.0
+  Rsafe: 20.0
+
+numerical:
+  dt: 0.1
+  T_total: 15.0
+  method: "RK4"
+
+visualization:
+  fps: 20
+  trail_length: 25
+  colormap: "hsv"
